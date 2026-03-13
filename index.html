@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BlitzDeutsch — Learn German, Fast & Real</title>
+  <meta name="description" content="Learn German fast with science-based methods for adults. Join the waitlist." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), #0d0d0d url("assets/background.png") center/cover no-repeat;
+      color: #fff;
+      font-family: "Inter", system-ui, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 24px;
+    }
+
+    .hero {
+      max-width: 720px;
+      text-align: center;
+    }
+
+    .logo {
+      display: block;
+      height: 36px;
+      width: auto;
+      margin: 0 auto 32px;
+      mix-blend-mode: lighten;
+    }
+
+    .headline {
+      font-size: clamp(32px, 5vw, 48px);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    .subcopy {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #b0b0b0;
+      margin-bottom: 40px;
+    }
+
+    .form {
+      display: flex;
+      gap: 12px;
+      max-width: 400px;
+      margin: 0 auto 12px;
+    }
+
+    .field {
+      flex: 1;
+    }
+
+    .field input {
+      width: 100%;
+      padding: 14px 18px;
+      border: 1px solid #333;
+      border-radius: 8px;
+      background: #0a0a0a;
+      color: #fff;
+      font-size: 15px;
+      outline: none;
+    }
+
+    .field input::placeholder {
+      color: #555;
+    }
+
+    .field input:focus {
+      border-color: #555;
+    }
+
+    .btn {
+      padding: 14px 24px;
+      border: none;
+      border-radius: 8px;
+      background: #fff;
+      color: #000;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #e5e5e5;
+    }
+
+    .hint {
+      font-size: 13px;
+      color: #555;
+    }
+
+    @media (max-width: 520px) {
+      .form {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="hero" aria-labelledby="hero-title">
+    <img src="assets/logo.png" alt="Solent" class="logo" />
+    <h1 id="hero-title" class="headline">
+      German, built on the science of how you actually learn.
+    </h1>
+    <p class="subcopy">
+      Spaced repetition, input flooding, interleaving — methods that work. For adults who want results, not gamification.
+    </p>
+    <form class="form" onsubmit="event.preventDefault(); this.reset();">
+      <div class="field">
+        <input
+          type="email"
+          name="email"
+          placeholder="Email"
+          aria-label="Email for waitlist"
+          required
+        />
+      </div>
+      <button class="btn" type="submit">Join</button>
+    </form>
+    <p class="hint">No spam. We’ll email when we launch.</p>
+  </main>
+</body>
+</html>
